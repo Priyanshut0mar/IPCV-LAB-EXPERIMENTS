@@ -2,10 +2,10 @@
   <img src="https://img.shields.io/badge/K.R.%20Mangalam-UNIVERSITY-blue?style=for-the-badge&logo=google-scholar&logoColor=white&labelColor=0A3D91&color=E53935">
 </p>
 
-# Image Processing & Computer Vision — Lab Files
+# Image Processing & Computer Vision — LAB FILE(ENSP354)
 
-* **Student Name:** Shikhar Bajpai  
-* **Roll No:** 2301010188  
+* **Student Name:** PRIYANSHU TOMAR  
+* **Roll No:** 2301010162  
 * **University:** KR Mangalam University  
 * **Instructor:** Atisha Dahiya Ma'am
 
@@ -25,12 +25,6 @@ IPCV-LAB-FILE/
 ├── exp_8.py
 ├── exp_9.py
 ├── exp_10.py
-├── exp_11.py
-├── exp_12.py
-├── exp_13.py
-├── exp_14.py
-├── exp_15.py
-├── exp_16.py
 ├── Output-Images/
 │   └── (output images for each experiment)
 └── README.md
@@ -52,12 +46,6 @@ IPCV-LAB-FILE/
 | `exp_8.py` | **Color Image Processing & Segmentation** — Process color images and perform color-based segmentation |
 | `exp_9.py` | **Image Compression** — Implement Huffman Coding and Run Length Coding for image compression |
 | `exp_10.py` | **Edge Detection & Segmentation** — Detect edges using Sobel, Canny operators and perform image segmentation |
-| `exp_11.py` | **Morphological Operations** — Apply dilation, erosion, opening, and closing morphological operations |
-| `exp_12.py` | **Threshold & Region-Based Segmentation** — Segment images using global thresholding, Otsu's method, and region-based techniques |
-| `exp_13.py` | **Shape Representation & Chain Code** — Represent object shapes and compute chain codes for boundary description |
-| `exp_14.py` | **CNN for Image Classification** — Build and train a Convolutional Neural Network for image classification |
-| `exp_15.py` | **Motion Estimation & Object Tracking** — Estimate motion and track objects across video frames |
-| `exp_16.py` | **Face Recognition using Machine Learning** — Implement face recognition using machine learning techniques |
 
 ---
 
@@ -105,5 +93,5 @@ All output images are saved in the `Output-Images/` folder after running each ex
 
 ## Academic Integrity
 
-All experiments are original individual submissions by Shikhar Bajpai (2301010188).
+All experiments are original individual submissions by PRIYANSHU TOMAR (2301010162).
 No plagiarism has been done.
